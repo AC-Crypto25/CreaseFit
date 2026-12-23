@@ -395,7 +395,7 @@ let active=null, filter='All exercises', sets=read('creasefit-sets',2);
 let checks=read('creasefit-checks',{});
 function read(k,d){try{return JSON.parse(localStorage.getItem(k))??d}catch{return d}}
 function save(k,v){try{localStorage.setItem(k,JSON.stringify(v))}catch{}}
-function page(p){for(const id of ['home','library','session'])$('#'+id).hidden=id!==p;document.querySelectorAll('.nav').forEach(b=>b.classList.toggle('active',b.dataset.page===(p==='session'?'home':p)));window.scrollTo({top:0,behavior:'instant'})}
+function page(p){if(p!=='library')closeSelectionMenu();for(const id of ['home','library','session'])$('#'+id).hidden=id!==p;document.querySelectorAll('.nav').forEach(b=>b.classList.toggle('active',b.dataset.page===(p==='session'?'home':p)));window.scrollTo({top:0,behavior:'instant'})}
 function browse(g='All exercises'){filter=g;$('#filter').value=g;$('#search').value='';page('library');renderLibrary()}
 function card(e,session=false){const [id,name,tags,dose,equipment,steps,tip,warning]=e;const target=active?.startsWith('group:')?sets:active==='M'?1:sets;const key=active+'-'+id;const checkHtml=session?'<div class="set-list">'+Array.from({length:target},(_,i)=>'<label class="set-box"><input type="checkbox" data-check="'+id+'" data-set="'+i+'" '+(checks[key]?.[i]?'checked':'')+'> '+(active==='M'?'Done':'Set '+(i+1))+'</label>').join('')+'</div>':'';return '<article class="exercise"><h3>'+name+'</h3><div class="badges">'+tags.map(t=>'<span class="badge">'+t+'</span>').join('')+'</div><p class="dose">'+dose+' · '+equipment+'</p>'+(warning?'<p class="warning">'+warning+'</p>':'')+checkHtml+'<details '+(session?'open':'')+'><summary>How to do it</summary><ol>'+steps.map(s=>'<li>'+s+'</li>').join('')+'</ol><p class="tip"><strong>Form & pressure:</strong> '+tip+'</p></details>'+videoCard(id)+(session?'':'<label class="set-box" style="margin-top:12px"><input type="checkbox" data-select="'+id+'" '+(selected.has(id)?'checked':'')+'> Add to my session</label><button class="secondary single" data-single="'+id+'" style="margin-top:12px">Practice this exercise</button>')+'</article>'}
 function matching(){const q=$('#search').value.trim().toLowerCase();return exercises.filter(e=>(filter==='All exercises'||e[2].includes(filter))&&(!q||[e[1],...e[2],e[4]].join(' ').toLowerCase().includes(q)))}
@@ -408,12 +408,53 @@ $('#routineGrid').innerHTML=Object.entries(routines).map(([id,r])=>'<button clas
 $('#homeGroups').innerHTML=groups.slice(1).map(g=>'<button class="group" data-group="'+g+'">'+g+'<span>'+exercises.filter(e=>e[2].includes(g)).length+' exercises</span></button>').join('');
 $('#filter').innerHTML=groups.map(g=>'<option>'+g+'</option>').join('');
 document.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;if(b.dataset.video){toggleVideo(b);return;}if(b.dataset.page==='home')page('home');if(b.dataset.page==='library')browse();if(b.dataset.group)browse(b.dataset.group);if(b.dataset.routine)openSession(b.dataset.routine);if(b.dataset.single)openSession('single:'+b.dataset.single)});
+let selectionPinned=false;
+setupSelectionMenu();
 selectionStatus();
 $('#start').onclick=()=>$('#routines').scrollIntoView({behavior:'smooth'});
 $('.brand').onclick=e=>{e.preventDefault();page('home')};$('#search').oninput=renderLibrary;$('#filter').onchange=e=>{filter=e.target.value;renderLibrary()};
-function selectionStatus(){const b=$('#customStart');b.textContent='Practice selected ('+selected.size+')';b.disabled=!selected.size}
+
+function setupSelectionMenu(){
+ const button=$('#customStart'), wrap=document.createElement('div');
+ wrap.className='selection-menu';
+ button.before(wrap);wrap.append(button);
+ const toggle=document.createElement('button');
+ toggle.type='button';toggle.id='selectionToggle';toggle.className='secondary selection-toggle';toggle.setAttribute('aria-label','Review selected exercises');toggle.setAttribute('aria-expanded','false');toggle.setAttribute('aria-controls','selectionPanel');toggle.textContent='▾';
+ const panel=document.createElement('section');panel.id='selectionPanel';panel.className='selection-panel';panel.hidden=true;panel.setAttribute('aria-label','Selected exercises');
+ panel.innerHTML='<div class="selection-panel-header"><strong>Selected exercises</strong><span id="selectionCount" aria-live="polite"></span></div><ul id="selectionList"></ul><p id="selectionEmpty">Select exercises from any muscle group to build your session.</p>';
+ wrap.append(toggle,panel);
+ const hover=window.matchMedia('(hover: hover) and (pointer: fine)');
+ wrap.addEventListener('mouseenter',()=>{if(hover.matches&&selected.size)showSelectionMenu(true)});
+ wrap.addEventListener('mouseleave',()=>{if(hover.matches&&!selectionPinned&&!wrap.contains(document.activeElement))showSelectionMenu(false)});
+ toggle.addEventListener('click',()=>{if(selectionPinned){selectionPinned=false;showSelectionMenu(false)}else{selectionPinned=true;showSelectionMenu(true)}});
+ wrap.addEventListener('focusout',e=>{if(!wrap.contains(e.relatedTarget)&&!selectionPinned&&!wrap.matches(':hover'))showSelectionMenu(false)});
+ document.addEventListener('pointerdown',e=>{if(!wrap.contains(e.target))closeSelectionMenu()});
+ document.addEventListener('keydown',e=>{if(e.key==='Escape'&&!panel.hidden){closeSelectionMenu();toggle.focus()}});
+ panel.addEventListener('click',e=>{
+  const remove=e.target.closest('[data-remove-selection]');if(!remove)return;
+  const id=remove.dataset.removeSelection;
+  selected.delete(id);save('creasefit-selected',[...selected]);
+  document.querySelectorAll('[data-select]').forEach(box=>{if(box.dataset.select===id)box.checked=false});
+  selectionStatus();
+  const next=panel.querySelector('[data-remove-selection]');(next||toggle).focus();
+ });
+ const css=document.createElement('style');
+ css.textContent='.selection-menu{display:flex;align-items:stretch;position:relative;gap:0;flex-shrink:0}.selection-menu #customStart{border-radius:8px 0 0 8px}.selection-menu .selection-toggle{border-left:0;border-radius:0 8px 8px 0;padding:10px 12px;min-width:45px;font-size:18px;line-height:1}.selection-panel{position:absolute;z-index:25;right:0;top:100%;width:min(350px,calc(100vw - 32px));background:white;border:1px solid var(--line);border-radius:12px;box-shadow:0 12px 35px #17342222;padding:15px;text-align:left;color:var(--ink)}.selection-panel-header{display:flex;align-items:center;justify-content:space-between;gap:12px}.selection-panel-header span{font-size:14px;color:var(--muted)}.selection-panel ul{list-style:none;margin:10px 0 0;padding:0}.selection-panel li{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:9px 0;border-top:1px solid var(--line);font-size:15px}.selection-remove{border:1px solid var(--line);border-radius:7px;background:white;color:var(--green);padding:5px 8px;min-height:34px;font-size:14px;font-weight:600;flex-shrink:0}.selection-remove:hover{background:#edf1e8}.selection-panel p{font-size:14px;color:var(--muted);margin:10px 0 0}.selection-panel[hidden]{display:none!important}@media(max-width:380px){.custom-bar{align-items:flex-end;flex-wrap:wrap}.selection-menu{margin-left:auto}}';
+ document.head.append(css);
+}
+function showSelectionMenu(open){const panel=$('#selectionPanel'),toggle=$('#selectionToggle');if(!panel)return;panel.hidden=!open;toggle.setAttribute('aria-expanded',String(open))}
+function closeSelectionMenu(){selectionPinned=false;showSelectionMenu(false)}
+function selectionStatus(){
+ const b=$('#customStart');b.textContent='Practice selected ('+selected.size+')';b.disabled=!selected.size;
+ const list=$('#selectionList');if(!list)return;
+ $('#selectionCount').textContent=selected.size+' selected';
+ $('#selectionEmpty').hidden=selected.size>0;
+ list.replaceChildren();
+ for(const id of selected){const e=byId[id];if(!e)continue;const li=document.createElement('li'),name=document.createElement('span'),remove=document.createElement('button');name.textContent=e[1];remove.type='button';remove.className='selection-remove';remove.dataset.removeSelection=id;remove.textContent='Remove';remove.setAttribute('aria-label','Remove '+e[1]);li.append(name,remove);list.append(li)}
+}
+
 $('#exerciseGrid').onchange=e=>{if(!e.target.matches('[data-select]'))return;const id=e.target.dataset.select;if(e.target.checked){if(selected.size>=6){e.target.checked=false;alert('Choose up to six exercises for a balanced session.');return}selected.add(id)}else selected.delete(id);save('creasefit-selected',[...selected]);selectionStatus()};
-$('#customStart').onclick=()=>openSession('custom');
+$('#customStart').onclick=()=>{closeSelectionMenu();openSession('custom')};
 $('#sets').onchange=e=>{sets=Number(e.target.value);save('creasefit-sets',sets);renderSession()};
 $('#sessionGrid').onchange=e=>{if(!e.target.matches('[data-check]'))return;const k=active+'-'+e.target.dataset.check;checks[k]??=[];checks[k][Number(e.target.dataset.set)]=e.target.checked;save('creasefit-checks',checks);progress()};
 $('#reset').onclick=()=>{if(!confirm('Clear the checks for this session?'))return;for(const id of sessionData().ids)delete checks[active+'-'+id];save('creasefit-checks',checks);renderSession()};
