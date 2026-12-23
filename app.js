@@ -63,329 +63,754 @@ exercises.push(
 
 const videoDemos = {
   "9090": {
-    "id": "f_7qIPxw6nE",
-    "title": "How To Do 90 90 Hip Rotations",
-    "source": "PureGym"
+    "tutorial": {
+      "id": "f_7qIPxw6nE",
+      "title": "How To Do 90 90 Hip Rotations",
+      "source": "PureGym"
+    },
+    "demo": {
+      "id": "BMUmyW1jepU",
+      "title": "90/90 Hip Switches | Improve Hip Mobility & Rotational Control",
+      "source": "uoasportsagility"
+    }
   },
   "push": {
-    "id": "WDIpL0pjun0",
-    "title": "How to do a Push-Up | Proper Form & Technique | NASM",
-    "source": "National Academy of Sports Medicine (NASM)",
+    "tutorial": {
+      "id": "WDIpL0pjun0",
+      "title": "How to do a Push-Up | Proper Form & Technique | NASM",
+      "source": "National Academy of Sports Medicine (NASM)"
+    },
+    "demo": {
+      "id": "Ql8PKKsDE70",
+      "title": "Push Up - OPEX Exercise Library",
+      "source": "OPEX Fitness"
+    },
     "note": "Use the wall or incline version if regular push-ups are uncomfortable."
   },
   "press": {
-    "id": "T0Y3OBF1bNI",
-    "title": "How To Do A Dumbbell Floor Press",
-    "source": "PureGym"
+    "tutorial": {
+      "id": "uUGDRwge4F8",
+      "title": "How To: Dumbbell Floor Press",
+      "source": "ScottHermanFitness"
+    },
+    "demo": {
+      "id": "jjlekYs1cfQ",
+      "title": "Dumbbell Floor Press - OPEX Exercise Library",
+      "source": "OPEX Fitness"
+    }
   },
   "shoulder": {
-    "id": "TsduLWuhlFM",
-    "title": "How To Do A Seated Shoulder Press",
-    "source": "PureGym"
+    "tutorial": {
+      "id": "rO_iEImwHyo",
+      "title": "Seated Dumbbell Shoulder Press | 2 Minute Tutorial",
+      "source": "Max Euceda"
+    },
+    "demo": {
+      "id": "HzIiNhHhhtA",
+      "title": "Seated Dumbbell Shoulder Press",
+      "source": "Renaissance Periodization"
+    }
   },
   "kick": {
-    "id": "ShCYaoHmWmk",
-    "title": "Dumbbell Kickback",
-    "source": "LivestrongWoman"
+    "tutorial": {
+      "id": "ShCYaoHmWmk",
+      "title": "Dumbbell Kickback",
+      "source": "LivestrongWoman"
+    },
+    "demo": {
+      "id": "L7ePk5b8uN0",
+      "title": "How To Perform A 2 Dumbbell Bent-over Tricep Kick Back Exercise",
+      "source": "Dimitri Giankoulas"
+    }
   },
   "row": {
-    "id": "6gvmcqr226U",
-    "title": "How To Do A Dumbbell Bent Over Row",
-    "source": "PureGym"
+    "tutorial": {
+      "id": "TeUzJmU25Rc",
+      "title": "How to Do a Bent-Over Row",
+      "source": "LIVESTRONG"
+    },
+    "demo": {
+      "id": "2MW94NxnGik",
+      "title": "How To Do Bent Over Two Dumbbell Row | Exercise Demo",
+      "source": "OriGym"
+    }
   },
   "fly": {
-    "id": "3MKmYlhxgOo",
-    "title": "Reverse Fly Tutorial - Proper Form and Technique",
-    "source": "Runna"
+    "tutorial": {
+      "id": "JoCRRZ3zRtI",
+      "title": "How to: Dumbbell Reverse Fly",
+      "source": "HybridFitness"
+    },
+    "demo": {
+      "id": "1s0W0ig2L1k",
+      "title": "How To Do Dumbbell Bent Over Reverse Fly | Exercise Demo",
+      "source": "OriGym"
+    }
   },
   "rdl": {
-    "id": "aa57T45iFSE",
-    "title": "How to do a Dumbbell Romanian Deadlift | Proper Form & Technique | NASM",
-    "source": "National Academy of Sports Medicine (NASM)"
+    "tutorial": {
+      "id": "aa57T45iFSE",
+      "title": "How to do a Dumbbell Romanian Deadlift | Proper Form & Technique | NASM",
+      "source": "National Academy of Sports Medicine (NASM)"
+    },
+    "demo": {
+      "id": "m7wORx1DyG0",
+      "title": "DB RDL (Exercise Library)",
+      "source": "Horton Barbell"
+    }
   },
   "bird": {
-    "id": "ZdAHe9_HeEw",
-    "title": "How to do a Bird Dog | Proper Form & Technique | NASM",
-    "source": "National Academy of Sports Medicine (NASM)"
+    "tutorial": {
+      "id": "ZdAHe9_HeEw",
+      "title": "How to do a Bird Dog | Proper Form & Technique | NASM",
+      "source": "National Academy of Sports Medicine (NASM)"
+    },
+    "demo": {
+      "id": "ww-6lRXvI9Y",
+      "title": "Physical Therapy - Bird Dog Exercise",
+      "source": "ChoosePT"
+    }
   },
   "crunch": {
-    "id": "0OxOI3sAIrM",
-    "title": "Bowflex® How-To | Crunches for Beginners",
-    "source": "BowFlex"
+    "tutorial": {
+      "id": "0OxOI3sAIrM",
+      "title": "Bowflex® How-To | Crunches for Beginners",
+      "source": "BowFlex"
+    },
+    "demo": {
+      "id": "NnVhqMQRvmM",
+      "title": "AB EXERCISE - How to do an abdominal crunch (ab crunch)",
+      "source": "PureGym"
+    }
   },
   "plank": {
-    "id": "A2b2EmIg0dA",
-    "title": "How To Plank (Proper Form | Cues | Progressions)",
-    "source": "E3 Rehab",
+    "tutorial": {
+      "id": "A2b2EmIg0dA",
+      "title": "How To Plank (Proper Form | Cues | Progressions)",
+      "source": "E3 Rehab"
+    },
+    "demo": {
+      "id": "3QZlgJ40LfU",
+      "title": "Demonstration of a Forearm Plank",
+      "source": "Hospital for Special Surgery"
+    },
     "note": "Stick with the beginner or knee-supported version; skip harder progressions."
   },
   "sideplank": {
-    "id": "K2j96_L8wS8",
-    "title": "Bent Knee Side Plank – Core exercise",
-    "source": "TurnFit"
+    "tutorial": {
+      "id": "K2j96_L8wS8",
+      "title": "Bent Knee Side Plank – Core exercise",
+      "source": "TurnFit"
+    },
+    "demo": {
+      "id": "zP1WOxdPSSk",
+      "title": "Bent Knee Side Plank - OPEX Exercise Library",
+      "source": "OPEX Fitness"
+    }
   },
   "deadbug": {
-    "id": "bxn9FBrt4-A",
-    "title": "How to do a Dead Bug | Proper Form & Technique | NASM",
-    "source": "National Academy of Sports Medicine (NASM)"
+    "tutorial": {
+      "id": "bxn9FBrt4-A",
+      "title": "How to do a Dead Bug | Proper Form & Technique | NASM",
+      "source": "National Academy of Sports Medicine (NASM)"
+    },
+    "demo": {
+      "id": "EJdSgLEnxBk",
+      "title": "Dead Bug - Opposite Arm & Leg",
+      "source": "Power Athlete"
+    }
   },
   "squat": {
-    "id": "nfX7IFK9UNI",
-    "title": "How to do a Goblet Squat  | Proper Form & Technique | NASM",
-    "source": "National Academy of Sports Medicine (NASM)"
+    "tutorial": {
+      "id": "nfX7IFK9UNI",
+      "title": "How to do a Goblet Squat  | Proper Form & Technique | NASM",
+      "source": "National Academy of Sports Medicine (NASM)"
+    },
+    "demo": {
+      "id": "Xjo_fY9Hl9w",
+      "title": "How To Do A DUMBBELL GOBLET SQUAT | Exercise Demonstration Video and Guide",
+      "source": "Live Lean TV Daily Exercises"
+    }
   },
   "lunge": {
-    "id": "u_zSfK5ZFU4",
-    "title": "Reverse Lunge Exercise: Proper Form",
-    "source": "BuiltLean",
+    "tutorial": {
+      "id": "u_zSfK5ZFU4",
+      "title": "Reverse Lunge Exercise: Proper Form",
+      "source": "BuiltLean"
+    },
+    "demo": {
+      "id": "WGLZEcxnggY",
+      "title": "Bodyweight Reverse Lunge | Exercise Demo | Coaching Software | QuickCoach",
+      "source": "QuickCoach"
+    },
     "note": "Use body weight only and skip lunges if your foot or Achilles hurts."
   },
   "bridge": {
-    "id": "WtilA9IJX1c",
-    "title": "Glute Bridges Exercise for Hips & Butt",
-    "source": "Release Physical Therapy Washington DC"
+    "tutorial": {
+      "id": "PhTDzR0TpZs",
+      "title": "How to Do a Glute Bridge Exercise: A Guide from Physical Therapists",
+      "source": "Hinge Health"
+    },
+    "demo": {
+      "id": "R1OXPHRqehw",
+      "title": "How to do a glute bridge.",
+      "source": "Cleveland Clinic"
+    }
   },
   "knee": {
-    "id": "zRpLATPywZA",
-    "title": "Proper Exercise Form: Standing Knee Raises",
-    "source": "99 Walks"
+    "tutorial": {
+      "id": "zRpLATPywZA",
+      "title": "Proper Exercise Form: Standing Knee Raises",
+      "source": "99 Walks"
+    },
+    "demo": {
+      "id": "zTOP9vrrrxg",
+      "title": "2. Office physical therapy: Standing hip flexor march",
+      "source": "Rose Physical Therapy Group"
+    }
   },
   "clam": {
-    "id": "tQ6pqITQx_Q",
-    "title": "Core Exercise: Clam Shells",
-    "source": "Children's Hospital Colorado"
+    "tutorial": {
+      "id": "2c5xiz4q7ow",
+      "title": "Clam Shell Exercise",
+      "source": "Margaret Martin, Physical Therapist"
+    },
+    "demo": {
+      "id": "7iXpLxKs1sY",
+      "title": "Clamshell Exercise",
+      "source": "PhysioplusHG"
+    }
   },
   "stretch": {
-    "id": "DXuStgWuJV8",
-    "title": "How to do a hip flexor stretch | Bupa Health",
-    "source": "Bupa Health"
+    "tutorial": {
+      "id": "DXuStgWuJV8",
+      "title": "How to do a hip flexor stretch | Bupa Health",
+      "source": "Bupa Health"
+    },
+    "demo": {
+      "id": "aCWCxkFJ89c",
+      "title": "How to Do a Half Kneeling Hip Flexor Stretch",
+      "source": "Your House Fitness"
+    }
   },
   "curl": {
-    "id": "B4RznoFvTl4",
-    "title": "How To Do Hammer Curls",
-    "source": "PureGym"
+    "tutorial": {
+      "id": "IOOU5yChBhk",
+      "title": "Instructional Fitness – Hammer Curls",
+      "source": "Instructionalfitness"
+    },
+    "demo": {
+      "id": "3mmoTAOcim4",
+      "title": "How To Do Dumbbell Hammer Curl | Exercise Demo",
+      "source": "OriGym"
+    }
   },
   "wrist": {
-    "id": "3VLTzIrnb5g",
-    "title": "How To Do Wrist Curls",
-    "source": "PureGym"
+    "tutorial": {
+      "id": "qMtmHwaCmYI",
+      "title": "How To: Seated Wrist Curl",
+      "source": "ScottHermanFitness"
+    },
+    "demo": {
+      "id": "kEXbp67nJDc",
+      "title": "Dumbbell Seated Wrist Curls",
+      "source": "Train With Cuz"
+    }
   },
   "farmer": {
-    "id": "h3I-fD7RYgE",
-    "title": "Farmers Hold",
-    "source": "Dr Donald A Ozello DC, NSCA-CPT"
+    "tutorial": {
+      "id": "h3I-fD7RYgE",
+      "title": "Farmers Hold",
+      "source": "Dr Donald A Ozello DC, NSCA-CPT"
+    },
+    "demo": {
+      "id": "Pvm5omaqlz4",
+      "title": "How to | Dumbbell Farmers Carry Hold",
+      "source": "Mayhem Athlete"
+    }
   },
   "calf": {
-    "id": "k8ipHzKeAkQ",
-    "title": "Exercises with an Athletic Trainer: Standing Calf Raises",
-    "source": "Children's Hospital Colorado",
-    "note": "Do not load a painful foot or Achilles tendon."
+    "tutorial": {
+      "id": "k8ipHzKeAkQ",
+      "title": "Exercises with an Athletic Trainer: Standing Calf Raises",
+      "source": "Children's Hospital Colorado"
+    },
+    "demo": {
+      "id": "4rgR6KtyHzI",
+      "title": "Standing double heel raises",
+      "source": "NHS inform"
+    },
+    "note": "Only when pain-free and medically cleared for recurring pain. Do not add weight."
   },
   "tib": {
-    "id": "gW0fVWA0Uko",
-    "title": "Great exercise for your shins: Tibialis Raises",
-    "source": "Matthias von HNL Physiotherapie"
+    "tutorial": {
+      "id": "gW0fVWA0Uko",
+      "title": "Great exercise for your shins: Tibialis Raises",
+      "source": "Matthias von HNL Physiotherapie"
+    },
+    "demo": {
+      "id": "VzIcGAgBiaM",
+      "title": "Tibialis Wall Raises (Exercise Demo)",
+      "source": "The Barefoot Sprinter"
+    }
   },
   "toe": {
-    "id": "QVZpBSVV9js",
-    "title": "How to Do a Toe Yoga Exercise: A Guide from Physical Therapists",
-    "source": "Hinge Health",
-    "note": "Gentle motion only; recurrent toe pain needs assessment first."
+    "tutorial": {
+      "id": "QVZpBSVV9js",
+      "title": "How to Do a Toe Yoga Exercise: A Guide from Physical Therapists",
+      "source": "Hinge Health"
+    },
+    "demo": {
+      "id": "SbQ2RYxbppE",
+      "title": "Toe Yoga Exercise for Plantar Fasciitis",
+      "source": "Sharp HealthCare"
+    },
+    "note": "Gentle seated movement only; recurring toe pain needs assessment first."
   },
   "wallpush": {
-    "id": "ZUuYbRgcHmg",
-    "title": "How to Do a Wall Push-Up",
-    "source": "AARP Answers"
+    "tutorial": {
+      "id": "ZUuYbRgcHmg",
+      "title": "How to Do a Wall Push-Up",
+      "source": "AARP Answers"
+    },
+    "demo": {
+      "id": "QpMTk21EmaM",
+      "title": "Wall Push Up - HASfit Push Up Exercise Demonstration - Beginner Push Ups - Easy Pushup",
+      "source": "HASfit"
+    }
   },
   "inclinepush": {
-    "id": "0JUrOH--Kdk",
-    "title": "How to do an Incline Push-Up | Proper Form & Technique | NASM",
-    "source": "National Academy of Sports Medicine (NASM)"
+    "tutorial": {
+      "id": "0JUrOH--Kdk",
+      "title": "How to do an Incline Push-Up | Proper Form & Technique | NASM",
+      "source": "National Academy of Sports Medicine (NASM)"
+    },
+    "demo": {
+      "id": "yAbg3_pJKvw",
+      "title": "How To Do An Incline Push Up",
+      "source": "PureGym"
+    }
   },
   "kneepush": {
-    "id": "N6QpUib22eU",
-    "title": "How to do Knee Push-Up | Joanna Soh",
-    "source": "Joanna Soh"
+    "tutorial": {
+      "id": "N6QpUib22eU",
+      "title": "How to do Knee Push-Up | Joanna Soh",
+      "source": "Joanna Soh"
+    },
+    "demo": {
+      "id": "X9sGmsGYYE0",
+      "title": "How To Press Up From Knees (Modified Press Up)",
+      "source": "PureGym"
+    },
+    "note": "Keep knees supported; stop if any joint hurts."
   },
   "squeeze": {
-    "id": "1iQt5BwSWYg",
-    "title": "How To Do A Dumbbell Squeeze Press",
-    "source": "PureGym",
-    "note": "The video may use a bench; use the floor variation described above."
+    "tutorial": {
+      "id": "1iQt5BwSWYg",
+      "title": "How To Do A Dumbbell Squeeze Press",
+      "source": "PureGym"
+    },
+    "demo": {
+      "id": "148apBtmngY",
+      "title": "Dumbbell Floor Crush Press - OPEX Exercise Library",
+      "source": "OPEX Fitness"
+    },
+    "note": "The tutorial shows the squeeze technique on a bench; the demonstration shows the floor version. Use the floor version in the written steps."
   },
   "onepress": {
-    "id": "Q1aqB3gzQd8",
-    "title": "Single Arm Dumbbell Floor Press - OPEX Exercise Library",
-    "source": "OPEX Fitness"
+    "tutorial": {
+      "id": "j_VYaFbPaVI",
+      "title": "How To: Single Arm Dumbbell Floor Press",
+      "source": "Fitness Lab"
+    },
+    "demo": {
+      "id": "Q1aqB3gzQd8",
+      "title": "Single Arm Dumbbell Floor Press - OPEX Exercise Library",
+      "source": "OPEX Fitness"
+    }
   },
   "closepress": {
-    "id": "I1Rdag-8dHY",
-    "title": "Close-Grip Dumbbell Presses on the Floor - Terry Fitness",
-    "source": "MypersonaltrainerTv"
+    "tutorial": {
+      "id": "I1Rdag-8dHY",
+      "title": "Close-Grip Dumbbell Presses on the Floor - Terry Fitness",
+      "source": "MypersonaltrainerTv"
+    },
+    "demo": {
+      "id": "gDO6U_C1ktE",
+      "title": "How to Do：DUMBBELL CLOSE GRIP FLOOR PRESS",
+      "source": "Leap Fitness"
+    }
   },
   "curlbasic": {
-    "id": "xxgxVU1NsNc",
-    "title": "Alternating Dumbbell Curl",
-    "source": "LivestrongWoman"
+    "tutorial": {
+      "id": "xxgxVU1NsNc",
+      "title": "Alternating Dumbbell Curl",
+      "source": "LivestrongWoman"
+    },
+    "demo": {
+      "id": "o2Tma5Cek48",
+      "title": "Alternating Dumbbell Curl - OPEX Exercise Library",
+      "source": "OPEX Fitness"
+    }
   },
   "concurl": {
-    "id": "Rz1KZN79trs",
-    "title": "Instructional Fitness – Concentration Curls",
-    "source": "Instructionalfitness"
+    "tutorial": {
+      "id": "Rz1KZN79trs",
+      "title": "Instructional Fitness – Concentration Curls",
+      "source": "Instructionalfitness"
+    },
+    "demo": {
+      "id": "Xc47YLxFftQ",
+      "title": "Seated Concentration Curl - OPEX Exercise Library",
+      "source": "OPEX Fitness"
+    }
   },
   "crosscurl": {
-    "id": "buP9fSqWcw4",
-    "title": "How To Do Cross Body Hammer Curl | Exercise Demo",
-    "source": "OriGym"
+    "tutorial": {
+      "id": "0jLf1MYSp3c",
+      "title": "Cross-Body Hammer Curl by Jim Stoppani",
+      "source": "Jim Stoppani, PhD"
+    },
+    "demo": {
+      "id": "buP9fSqWcw4",
+      "title": "How To Do Cross Body Hammer Curl | Exercise Demo",
+      "source": "OriGym"
+    }
   },
   "reversecurl": {
-    "id": "hUA-fIpM7nA",
-    "title": "Dumbbell Reverse Curl - OPEX Exercise Library",
-    "source": "OPEX Fitness"
+    "tutorial": {
+      "id": "EoYWMB856cA",
+      "title": "Dumbbell Reverse Curl",
+      "source": "LivestrongWoman"
+    },
+    "demo": {
+      "id": "hUA-fIpM7nA",
+      "title": "Dumbbell Reverse Curl - OPEX Exercise Library",
+      "source": "OPEX Fitness"
+    }
   },
   "sideRaise": {
-    "id": "z-kOn7flIZg",
-    "title": "How To Do Lateral Raises",
-    "source": "PureGym"
+    "tutorial": {
+      "id": "PzsMitRdI_8",
+      "title": "How to do the Dumbbell Lateral Raise | 2 Minute Tutorial",
+      "source": "Max Euceda"
+    },
+    "demo": {
+      "id": "XPPfnSEATJA",
+      "title": "How to do a Dumbbell Lateral Raise",
+      "source": "National Academy of Sports Medicine"
+    }
   },
   "frontRaise": {
-    "id": "2ZS1Ae5n90M",
-    "title": "Instructional Fitness – Dumbbell Front Raises",
-    "source": "Instructionalfitness"
+    "tutorial": {
+      "id": "2ZS1Ae5n90M",
+      "title": "Instructional Fitness – Dumbbell Front Raises",
+      "source": "Instructionalfitness"
+    },
+    "demo": {
+      "id": "c4EhnuYZQI8",
+      "title": "Dumbbell Alternating Front Raise",
+      "source": "FITTR"
+    }
   },
   "wallslide": {
-    "id": "rw35lIr2LjA",
-    "title": "Sports Injury Prevention PT – Scapular Wall Slides",
-    "source": "Mary Free Bed Rehabilitation Hospital"
+    "tutorial": {
+      "id": "rw35lIr2LjA",
+      "title": "Sports Injury Prevention PT – Scapular Wall Slides",
+      "source": "Mary Free Bed Rehabilitation Hospital"
+    },
+    "demo": {
+      "id": "f7Agqq0S1bI",
+      "title": "HOW TO: Standing Wall Slide",
+      "source": "Fight Fitness"
+    }
   },
   "external": {
-    "id": "sOODKfjE9Io",
-    "title": "Side Lying Shoulder External Rotation (ER)",
-    "source": "Hope Physical Therapy and Aquatics",
-    "note": "Use the unweighted version first."
+    "tutorial": {
+      "id": "sOODKfjE9Io",
+      "title": "Side Lying Shoulder External Rotation (ER)",
+      "source": "Hope Physical Therapy and Aquatics"
+    },
+    "demo": {
+      "id": "8WH-jHa4r8M",
+      "title": "Side lying shoulder external rotation",
+      "source": "TrackActive"
+    },
+    "note": "Start without weight, even if a clip shows a dumbbell."
   },
   "supportedrow": {
-    "id": "ZRSGpBUVcNw",
-    "title": "How To Do Single Arm Dumbbell Rows",
-    "source": "PureGym",
-    "note": "Use a sturdy supported position and light weights as described above."
+    "tutorial": {
+      "id": "ZRSGpBUVcNw",
+      "title": "How To Do Single Arm Dumbbell Rows",
+      "source": "PureGym"
+    },
+    "demo": {
+      "id": "wi1k4tFbNUU",
+      "title": "Single Arm Dumbbell Row - HASfit Back Exercise Demonstration - One Dumbbell Row - Supported Row",
+      "source": "HASfit"
+    },
+    "note": "Use a fixed counter or sturdy support, and light weights."
   },
   "pronew": {
-    "id": "tl9GV1DjwYs",
-    "title": "Prone W Raises Tutorial | Strengthen Your Posture, Back, Shoulders, Improve Neck & Shoulder Pain",
-    "source": "FitFx Training"
+    "tutorial": {
+      "id": "tl9GV1DjwYs",
+      "title": "Prone W Raises Tutorial | Strengthen Your Posture, Back, Shoulders, Improve Neck & Shoulder Pain",
+      "source": "FitFx Training"
+    },
+    "demo": {
+      "id": "gkfzlPsjg9s",
+      "title": "Prone W",
+      "source": "Hope Physical Therapy and Aquatics"
+    }
   },
   "scap": {
-    "id": "4MWVYOqxdC8",
-    "title": "Shoulder Blade Push Ups for Scapular Stability with Jamie Snow",
-    "source": "Body Works Sports Physiotherapy"
+    "tutorial": {
+      "id": "4MWVYOqxdC8",
+      "title": "Shoulder Blade Push Ups for Scapular Stability with Jamie Snow",
+      "source": "Body Works Sports Physiotherapy"
+    },
+    "demo": {
+      "id": "lFIVKfKsfsE",
+      "title": "Wall Scapular Push-Up: Straight-Arm Serratus Activation",
+      "source": "Joel Neris"
+    }
   },
   "hinge": {
-    "id": "2W_gXhut5S8",
-    "title": "How to Do a Hip Hinge: A Guide from Physical Therapists",
-    "source": "Hinge Health"
+    "tutorial": {
+      "id": "2W_gXhut5S8",
+      "title": "How to Do a Hip Hinge: A Guide from Physical Therapists",
+      "source": "Hinge Health"
+    },
+    "demo": {
+      "id": "e3bJ56AgCss",
+      "title": "Bodyweight Hip Hinge Demonstration",
+      "source": "Simon Wallgren"
+    }
   },
   "sitstand": {
-    "id": "3rURYQYkoQs",
-    "title": "Sit-to-Stands – Your Exercise Solution (YES)",
-    "source": "Arthritis Foundation"
+    "tutorial": {
+      "id": "3rURYQYkoQs",
+      "title": "Sit-to-Stands – Your Exercise Solution (YES)",
+      "source": "Arthritis Foundation"
+    },
+    "demo": {
+      "id": "ITv-_BkcrD0",
+      "title": "Sit to Stand",
+      "source": "Baptist Health"
+    }
   },
   "wallsit": {
-    "id": "6Li55TURhVg",
-    "title": "How To Do A Wall Sit",
-    "source": "PureGym"
+    "tutorial": {
+      "id": "JaZNYM3zAP0",
+      "title": "How To Do a Wall Sit | The Right Way",
+      "source": "Well+Good"
+    },
+    "demo": {
+      "id": "CoGaiX4P_BQ",
+      "title": "Wall Sit - OPEX Exercise Library",
+      "source": "OPEX Fitness"
+    }
   },
   "hamwalk": {
-    "id": "YpCn6njeNaU",
-    "title": "Heel Slides",
-    "source": "Baptist Health"
+    "tutorial": {
+      "id": "BDHDebaYh-E",
+      "title": "Supine Heel Slides",
+      "source": "Restore Physical Therapy, LLC"
+    },
+    "demo": {
+      "id": "c-gRSlCfNZE",
+      "title": "Heel Slides in Supine",
+      "source": "MSK Medicine"
+    },
+    "note": "Use the unweighted, bent-knee version in the written guide."
   },
   "sidelying": {
-    "id": "xVSwJhJCsgo",
-    "title": "How to do a Side-Lying Leg Raise",
-    "source": "National Academy of Sports Medicine (NASM)"
+    "tutorial": {
+      "id": "IjDSMpSTklg",
+      "title": "Side Lying Leg Lifts",
+      "source": "Margaret Martin, Physical Therapist"
+    },
+    "demo": {
+      "id": "ifF1BPzUwU4",
+      "title": "Side Lying Hip Abduction",
+      "source": "MyPhysioRehab"
+    }
   },
   "adductor": {
-    "id": "WtAz2EQBsmo",
-    "title": "Side lying inner thigh lifts",
-    "source": "Restore Physical Therapy, LLC"
+    "tutorial": {
+      "id": "lhwT35sshrI",
+      "title": "Side Lying Hip Adduction",
+      "source": "Baptist Health"
+    },
+    "demo": {
+      "id": "nCkyjl20TFQ",
+      "title": "Side-Lying Adductor Leg Raises",
+      "source": "Elite Performance Institute"
+    }
   },
   "seatedhip": {
-    "id": "6gOv516iooU",
-    "title": "Seated Hip Flexion - Ask Doctor Jo",
-    "source": "AskDoctorJo"
+    "tutorial": {
+      "id": "6gOv516iooU",
+      "title": "Seated Hip Flexion - Ask Doctor Jo",
+      "source": "AskDoctorJo"
+    },
+    "demo": {
+      "id": "gWVWKWwn2LM",
+      "title": "Seated Hip Flexor Marching",
+      "source": "MaxWell Nutrition"
+    }
   },
   "seatedcalf": {
-    "id": "BxfKOyI8sUg",
-    "title": "How to Do a Seated Calf Raise: A Guide from Physical Therapists",
-    "source": "Hinge Health",
+    "tutorial": {
+      "id": "BxfKOyI8sUg",
+      "title": "How to Do a Seated Calf Raise: A Guide from Physical Therapists",
+      "source": "Hinge Health"
+    },
+    "demo": {
+      "id": "1L_19ECNpX4",
+      "title": "Seated Heel Raises Stretch - Physical Therapy Exercises",
+      "source": "TSAOG Orthopaedics & Spine"
+    },
     "note": "Only practice if pain-free and cleared when needed; no added weight."
   },
   "anklecircles": {
-    "id": "mzTQGYGI0Ng",
-    "title": "Ankle Circles – Ask Doctor Jo",
-    "source": "AskDoctorJo",
+    "tutorial": {
+      "id": "mzTQGYGI0Ng",
+      "title": "Ankle Circles – Ask Doctor Jo",
+      "source": "AskDoctorJo"
+    },
+    "demo": {
+      "id": "8pfVPBQ2Okk",
+      "title": "BORT Ankle Exercises | Beginner Seated Ankle Circles",
+      "source": "BORT GmbH"
+    },
     "note": "You can sit comfortably on a chair for the same gentle ankle movement."
   },
   "seatedankle": {
-    "id": "KxfFzSOAT7g",
-    "title": "Ankle Pumps",
-    "source": "Michigan Medicine"
+    "tutorial": {
+      "id": "beOqeaU61Fg",
+      "title": "Doing Ankle Pump Exercises as Physical Therapy Treatment",
+      "source": "eHowFitness"
+    },
+    "demo": {
+      "id": "Ow8AQubtCCI",
+      "title": "4 - Seated Ankle Pumps",
+      "source": "PhysioMax Wellness"
+    }
   },
   "wristext": {
-    "id": "-06PlhD_aXE",
-    "title": "How to do a Wrist Extension",
-    "source": "National Academy of Sports Medicine (NASM)"
+    "tutorial": {
+      "id": "fRVlCqyAzBw",
+      "title": "Tennis Elbow Exercises | Wrist Extension with Dumbbell",
+      "source": "Physio Logic NYC"
+    },
+    "demo": {
+      "id": "6TtkRqPjmsg",
+      "title": "Seated Wrist Extension With Dumbbell",
+      "source": "OrthoIndy"
+    },
+    "note": "Start without weight. Follow the written instructions rather than treating these videos as a rehab prescription."
   },
   "opencan": {
-    "id": "VV7zsl6LafM",
-    "title": "Forearm Pronation Supination",
-    "source": "Baptist Health",
-    "note": "Use no weight and follow the comfortable range described above."
+    "tutorial": {
+      "id": "VV7zsl6LafM",
+      "title": "Forearm Pronation Supination",
+      "source": "Baptist Health"
+    },
+    "demo": {
+      "id": "ZY-OIuj8qOE",
+      "title": "How to Do Seated Forearm Pronation and Supination AROM Exercise | 30 Seconds |MedBridge",
+      "source": "Medbridge"
+    },
+    "note": "Use no weight. Keep the movement gentle and controlled."
   },
   "pelvic": {
-    "id": "RZi6di5IjW8",
-    "title": "Pelvic Tilts - Spine School",
-    "source": "Nottingham University Hospitals NHS Trust"
+    "tutorial": {
+      "id": "4j0vN1WEIyg",
+      "title": "Posterior Pelvic Tilt Exercise",
+      "source": "HCA HealthONE"
+    },
+    "demo": {
+      "id": "-AWtsAzHBp4",
+      "title": "OrthoIndy Exercises | Supine Posterior Pelvic Tilt",
+      "source": "OrthoIndy"
+    }
   },
   "march": {
-    "id": "4Xx3Ibpn83A",
-    "title": "Supine Marching | B3 Physical Therapy",
-    "source": "Cara Giusti, PT, DPT"
+    "tutorial": {
+      "id": "4Xx3Ibpn83A",
+      "title": "Supine Marching | B3 Physical Therapy",
+      "source": "Cara Giusti, PT, DPT"
+    },
+    "demo": {
+      "id": "B-BdRV5eOdw",
+      "title": "Supine Marches - Top 5 Warm-Up Exercises For Dancers - Zion Physical Therapy",
+      "source": "Zion Physical Therapy"
+    }
   },
   "thoracic": {
-    "id": "OW6YHlxY6JI",
-    "title": "Open Book Stretch - Physical Therapy Exercises",
-    "source": "TSAOG Orthopaedics & Spine"
+    "tutorial": {
+      "id": "R-_gy9GUd2M",
+      "title": "Open Book Stretch | Direct Physical Therapy Yonkers",
+      "source": "Direct Physical Therapy – Yonkers"
+    },
+    "demo": {
+      "id": "j-JoxWp3cSI",
+      "title": "Side Lying Open Book",
+      "source": "Seattle Fire Department"
+    }
   },
   "reach": {
-    "id": "aJBEW7a4ADc",
-    "title": "Seated Overhead Stretch",
-    "source": "California Mobility",
-    "note": "Use the seated, comfortable range described above."
+    "tutorial": {
+      "id": "aJBEW7a4ADc",
+      "title": "Seated Overhead Stretch",
+      "source": "California Mobility"
+    },
+    "demo": {
+      "id": "jFM-Hg9V8fM",
+      "title": "Home Exercise: Seated Arm Raise",
+      "source": "The Chair Lady"
+    },
+    "note": "The demonstration raises arms out to the sides; follow the comfortable forward reach in the written guide if preferred."
   }
 };
 function escapeVideoText(value){return String(value).replace(/[&<>"']/g,ch=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[ch]));}
+function videoChoice(id,kind,v){
+ const label=kind==='tutorial'?'Tutorial':'Demonstration';
+ const buttonLabel=kind==='tutorial'?'Watch tutorial':'Watch demo';
+ return '<div class="video-choice" style="margin-top:12px"><div class="video-meta"><strong>'+label+'</strong><p>'+escapeVideoText(v.title)+' <span class="video-source">· '+escapeVideoText(v.source)+'</span></p></div>'+
+ '<div class="video-actions"><button type="button" class="secondary video-btn" data-video="'+id+'" data-kind="'+kind+'" aria-expanded="false">▶ '+buttonLabel+'</button>'+
+ '<a href="https://www.youtube.com/watch?v='+v.id+'" target="_blank" rel="noopener noreferrer" aria-label="Open '+label.toLowerCase()+' on YouTube">Open on YouTube</a></div><div class="video-frame" hidden></div></div>';
+}
 function videoCard(id){
  const v=videoDemos[id];if(!v)return '';
- const safeTitle=escapeVideoText(v.title),safeSource=escapeVideoText(v.source);
- return '<section class="video-demo" aria-label="Video demonstration"><div class="video-meta"><strong>Video demonstration</strong><p>'+safeTitle+' <span class="video-source">· '+safeSource+'</span></p></div>'+
- (v.note?'<p class="video-note">'+escapeVideoText(v.note)+'</p>':'')+
- '<div class="video-actions"><button type="button" class="secondary video-btn" data-video="'+id+'" aria-expanded="false">▶ Watch demo</button>'+
- '<a href="https://www.youtube.com/watch?v='+v.id+'" target="_blank" rel="noopener noreferrer">Open on YouTube</a></div>'+
- '<div class="video-frame" hidden></div></section>';
+ return '<section class="video-demo" aria-label="Exercise videos">'+
+ '<div class="video-meta"><strong>Learn the movement</strong><p>Start with the tutorial, then use the demonstration as a form reference. Follow the beginner instructions above for weights and repetitions.</p></div>'+
+ videoChoice(id,'tutorial',v.tutorial)+videoChoice(id,'demo',v.demo)+
+ (v.note?'<p class="video-note">'+escapeVideoText(v.note)+'</p>':'')+'</section>';
+}
+function closeVideo(button){
+ const box=button.closest('.video-choice').querySelector('.video-frame');
+ box.replaceChildren();box.hidden=true;
+ button.textContent=button.dataset.kind==='tutorial'?'▶ Watch tutorial':'▶ Watch demo';
+ button.setAttribute('aria-expanded','false');
+}
+function closeAllVideos(){
+ document.querySelectorAll('.video-btn[aria-expanded="true"]').forEach(closeVideo);
 }
 function toggleVideo(button){
  stopNarration();
- const demo=videoDemos[button.dataset.video],box=button.closest('.video-demo').querySelector('.video-frame');
- if(!demo)return;
- if(!box.hidden){box.replaceChildren();box.hidden=true;button.textContent='▶ Watch demo';button.setAttribute('aria-expanded','false');return;}
+ const video=videoDemos[button.dataset.video]?.[button.dataset.kind];
+ const box=button.closest('.video-choice').querySelector('.video-frame');
+ if(!video)return;
+ const wasOpen=!box.hidden;
+ closeAllVideos();
+ if(wasOpen)return;
  const iframe=document.createElement('iframe');
- iframe.src='https://www.youtube-nocookie.com/embed/'+demo.id+'?rel=0&playsinline=1';
- iframe.title=demo.title;iframe.loading='lazy';iframe.allow='accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share';iframe.allowFullscreen=true;iframe.referrerPolicy='strict-origin-when-cross-origin';
+ iframe.src='https://www.youtube-nocookie.com/embed/'+video.id+'?rel=0&playsinline=1';
+ iframe.title=video.title;iframe.loading='lazy';iframe.allow='accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share';iframe.allowFullscreen=true;iframe.referrerPolicy='strict-origin-when-cross-origin';
  box.replaceChildren(iframe);box.hidden=false;button.textContent='Hide video';button.setAttribute('aria-expanded','true');
 }
-
 
 let activeNarration=null;
 function narrationAvailable(){return 'speechSynthesis' in window && 'SpeechSynthesisUtterance' in window}
@@ -433,14 +858,14 @@ let active=null, filter='All exercises', sets=read('creasefit-sets',2);
 let checks=read('creasefit-checks',{});
 function read(k,d){try{return JSON.parse(localStorage.getItem(k))??d}catch{return d}}
 function save(k,v){try{localStorage.setItem(k,JSON.stringify(v))}catch{}}
-function page(p){stopNarration();if(p!=='library')closeSelectionMenu();for(const id of ['home','library','session'])$('#'+id).hidden=id!==p;document.querySelectorAll('.nav').forEach(b=>b.classList.toggle('active',b.dataset.page===(p==='session'?'home':p)));window.scrollTo({top:0,behavior:'instant'})}
+function page(p){stopNarration();closeAllVideos();if(p!=='library')closeSelectionMenu();for(const id of ['home','library','session'])$('#'+id).hidden=id!==p;document.querySelectorAll('.nav').forEach(b=>b.classList.toggle('active',b.dataset.page===(p==='session'?'home':p)));window.scrollTo({top:0,behavior:'instant'})}
 function browse(g='All exercises'){filter=g;$('#filter').value=g;$('#search').value='';page('library');renderLibrary()}
 function card(e,session=false){const [id,name,tags,dose,equipment,steps,tip,warning]=e;const target=active?.startsWith('group:')?sets:active==='M'?1:sets;const key=active+'-'+id;const checkHtml=session?'<div class="set-list">'+Array.from({length:target},(_,i)=>'<label class="set-box"><input type="checkbox" data-check="'+id+'" data-set="'+i+'" '+(checks[key]?.[i]?'checked':'')+'> '+(active==='M'?'Done':'Set '+(i+1))+'</label>').join('')+'</div>':'';return '<article class="exercise"><h3>'+name+'</h3><div class="badges">'+tags.map(t=>'<span class="badge">'+t+'</span>').join('')+'</div><p class="dose">'+dose+' · '+equipment+'</p>'+(warning?'<p class="warning">'+warning+'</p>':'')+checkHtml+'<details '+(session?'open':'')+'><summary>How to do it</summary><ol>'+steps.map(s=>'<li>'+s+'</li>').join('')+'</ol><p class="tip"><strong>Form & pressure:</strong> '+tip+'</p></details>'+narrationCard(id)+videoCard(id)+(session?'':'<label class="set-box" style="margin-top:12px"><input type="checkbox" data-select="'+id+'" '+(selected.has(id)?'checked':'')+'> Add to my session</label><button class="secondary single" data-single="'+id+'" style="margin-top:12px">Practice this exercise</button>')+'</article>'}
 function matching(){const q=$('#search').value.trim().toLowerCase();return exercises.filter(e=>(filter==='All exercises'||e[2].includes(filter))&&(!q||[e[1],...e[2],e[4]].join(' ').toLowerCase().includes(q)))}
-function renderLibrary(){stopNarration();let list=matching();$('#resultCount').textContent=list.length+' exercise'+(list.length===1?'':'s');$('#exerciseGrid').innerHTML=list.map(e=>card(e)).join('')||'<p>No matching exercises. Try a different search.</p>'}
+function renderLibrary(){stopNarration();closeAllVideos();let list=matching();$('#resultCount').textContent=list.length+' exercise'+(list.length===1?'':'s');$('#exerciseGrid').innerHTML=list.map(e=>card(e)).join('')||'<p>No matching exercises. Try a different search.</p>'}
 function sessionData(){if(active==='custom')return {title:'Custom session',description:'Practice your selected exercises at a comfortable level.',ids:[...selected]};if(routines[active])return routines[active];if(active?.startsWith('single:')){const id=active.split(':')[1];return {title:byId[id][1],description:'Practice at a comfortable level.',ids:[id]}}return null}
 function openSession(id){active=id;page('session');renderSession()}
-function renderSession(){stopNarration();const s=sessionData();if(!s)return;$('#sessionTitle').textContent=s.title;$('#sessionDescription').textContent=s.description;$('#sets').value=sets;$('#sets').disabled=active==='M';$('#setHint').textContent=active==='M'?'Move gently. Skip any exercise that causes pain.':'Choose a comfortable amount. Three sets are optional as your technique and recovery improve.';$('#sessionGrid').innerHTML=s.ids.map(id=>card(byId[id],true)).join('');progress()}
+function renderSession(){stopNarration();closeAllVideos();const s=sessionData();if(!s)return;$('#sessionTitle').textContent=s.title;$('#sessionDescription').textContent=s.description;$('#sets').value=sets;$('#sets').disabled=active==='M';$('#setHint').textContent=active==='M'?'Move gently. Skip any exercise that causes pain.':'Choose a comfortable amount. Three sets are optional as your technique and recovery improve.';$('#sessionGrid').innerHTML=s.ids.map(id=>card(byId[id],true)).join('');progress()}
 function progress(){let s=sessionData();if(!s)return;let n=0;for(let id of s.ids){if((checks[active+'-'+id]||[]).slice(0,active==='M'?1:sets).some(Boolean))n++}$('#sessionProgress').textContent=n===0?'Ready when you are':n+' exercise'+(n===1?'':'s')+' practiced'}
 $('#routineGrid').innerHTML=Object.entries(routines).map(([id,r])=>'<button class="routine" data-routine="'+id+'"><span class="tag">'+r.type+'</span><h3>'+r.title+'</h3><p>'+r.description+'</p><span class="start">Open workout</span></button>').join('');
 $('#homeGroups').innerHTML=groups.slice(1).map(g=>'<button class="group" data-group="'+g+'">'+g+'<span>'+exercises.filter(e=>e[2].includes(g)).length+' exercises</span></button>').join('');
