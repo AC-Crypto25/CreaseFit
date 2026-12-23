@@ -84,9 +84,9 @@ const videoDemos = {
     "source": "PureGym"
   },
   "kick": {
-    "id": "L7ePk5b8uN0",
-    "title": "How To Perform A 2 Dumbbell Bent-over Tricep Kick Back Exercise",
-    "source": "Dimitri Giankoulas"
+    "id": "ShCYaoHmWmk",
+    "title": "Dumbbell Kickback",
+    "source": "LivestrongWoman"
   },
   "row": {
     "id": "6gvmcqr226U",
@@ -114,15 +114,15 @@ const videoDemos = {
     "source": "BowFlex"
   },
   "plank": {
-    "id": "ao5nY7lb088",
-    "title": "Forearm Plank - OPEX Exercise Library",
-    "source": "OPEX Fitness",
-    "note": "Choose the knee-supported version if needed."
+    "id": "A2b2EmIg0dA",
+    "title": "How To Plank (Proper Form | Cues | Progressions)",
+    "source": "E3 Rehab",
+    "note": "Stick with the beginner or knee-supported version; skip harder progressions."
   },
   "sideplank": {
-    "id": "zP1WOxdPSSk",
-    "title": "Bent Knee Side Plank - OPEX Exercise Library",
-    "source": "OPEX Fitness"
+    "id": "K2j96_L8wS8",
+    "title": "Bent Knee Side Plank – Core exercise",
+    "source": "TurnFit"
   },
   "deadbug": {
     "id": "bxn9FBrt4-A",
@@ -135,9 +135,10 @@ const videoDemos = {
     "source": "National Academy of Sports Medicine (NASM)"
   },
   "lunge": {
-    "id": "WGLZEcxnggY",
-    "title": "Bodyweight Reverse Lunge | Exercise Demo | Coaching Software | QuickCoach",
-    "source": "QuickCoach"
+    "id": "u_zSfK5ZFU4",
+    "title": "Reverse Lunge Exercise: Proper Form",
+    "source": "BuiltLean",
+    "note": "Use body weight only and skip lunges if your foot or Achilles hurts."
   },
   "bridge": {
     "id": "WtilA9IJX1c",
@@ -186,9 +187,9 @@ const videoDemos = {
     "source": "Matthias von HNL Physiotherapie"
   },
   "toe": {
-    "id": "dSV5WUvIDnM",
-    "title": "Toe Yoga - Kinetic U Exercise Series",
-    "source": "Tangelo - Seattle Chiropractor + Rehab",
+    "id": "QVZpBSVV9js",
+    "title": "How to Do a Toe Yoga Exercise: A Guide from Physical Therapists",
+    "source": "Hinge Health",
     "note": "Gentle motion only; recurrent toe pain needs assessment first."
   },
   "wallpush": {
@@ -223,14 +224,14 @@ const videoDemos = {
     "source": "MypersonaltrainerTv"
   },
   "curlbasic": {
-    "id": "nJxbtI4C1bU",
-    "title": "Alternating Bicep Curls - Form",
-    "source": "Mariana Sardelli"
+    "id": "xxgxVU1NsNc",
+    "title": "Alternating Dumbbell Curl",
+    "source": "LivestrongWoman"
   },
   "concurl": {
-    "id": "llD6MImgqe8",
-    "title": "How To Do Concentration Curls",
-    "source": "PureGym"
+    "id": "Rz1KZN79trs",
+    "title": "Instructional Fitness – Concentration Curls",
+    "source": "Instructionalfitness"
   },
   "crosscurl": {
     "id": "buP9fSqWcw4",
@@ -248,14 +249,14 @@ const videoDemos = {
     "source": "PureGym"
   },
   "frontRaise": {
-    "id": "zkP0MsTcIVU",
-    "title": "How To Do A Dumbbell Front Raise",
-    "source": "PureGym"
+    "id": "2ZS1Ae5n90M",
+    "title": "Instructional Fitness – Dumbbell Front Raises",
+    "source": "Instructionalfitness"
   },
   "wallslide": {
-    "id": "o0xx5gypKZc",
-    "title": "Wall Slides (Exercise Library)",
-    "source": "Horton Barbell"
+    "id": "rw35lIr2LjA",
+    "title": "Sports Injury Prevention PT – Scapular Wall Slides",
+    "source": "Mary Free Bed Rehabilitation Hospital"
   },
   "external": {
     "id": "sOODKfjE9Io",
@@ -275,14 +276,14 @@ const videoDemos = {
     "source": "FitFx Training"
   },
   "scap": {
-    "id": "lFIVKfKsfsE",
-    "title": "Wall Scapular Push-Up: Straight-Arm Serratus Activation",
-    "source": "Joel Neris"
+    "id": "4MWVYOqxdC8",
+    "title": "Shoulder Blade Push Ups for Scapular Stability with Jamie Snow",
+    "source": "Body Works Sports Physiotherapy"
   },
   "hinge": {
-    "id": "e3bJ56AgCss",
-    "title": "Bodyweight Hip Hinge Demonstration",
-    "source": "Simon Wallgren"
+    "id": "2W_gXhut5S8",
+    "title": "How to Do a Hip Hinge: A Guide from Physical Therapists",
+    "source": "Hinge Health"
   },
   "sitstand": {
     "id": "3rURYQYkoQs",
@@ -315,15 +316,16 @@ const videoDemos = {
     "source": "AskDoctorJo"
   },
   "seatedcalf": {
-    "id": "1L_19ECNpX4",
-    "title": "Seated Heel Raises Stretch - Physical Therapy Exercises",
-    "source": "TSAOG Orthopaedics & Spine",
-    "note": "Only practice if pain-free and cleared when needed."
+    "id": "BxfKOyI8sUg",
+    "title": "How to Do a Seated Calf Raise: A Guide from Physical Therapists",
+    "source": "Hinge Health",
+    "note": "Only practice if pain-free and cleared when needed; no added weight."
   },
   "anklecircles": {
-    "id": "8pfVPBQ2Okk",
-    "title": "BORT Ankle Exercises | Beginner Seated Ankle Circles",
-    "source": "BORT GmbH"
+    "id": "mzTQGYGI0Ng",
+    "title": "Ankle Circles – Ask Doctor Jo",
+    "source": "AskDoctorJo",
+    "note": "You can sit comfortably on a chair for the same gentle ankle movement."
   },
   "seatedankle": {
     "id": "KxfFzSOAT7g",
@@ -336,9 +338,10 @@ const videoDemos = {
     "source": "National Academy of Sports Medicine (NASM)"
   },
   "opencan": {
-    "id": "R75fMGt5uww",
-    "title": "Forearm Rotator Exercise",
-    "source": "Joint Surgeon"
+    "id": "VV7zsl6LafM",
+    "title": "Forearm Pronation Supination",
+    "source": "Baptist Health",
+    "note": "Use no weight and follow the comfortable range described above."
   },
   "pelvic": {
     "id": "RZi6di5IjW8",
@@ -373,6 +376,7 @@ function videoCard(id){
  '<div class="video-frame" hidden></div></section>';
 }
 function toggleVideo(button){
+ stopNarration();
  const demo=videoDemos[button.dataset.video],box=button.closest('.video-demo').querySelector('.video-frame');
  if(!demo)return;
  if(!box.hidden){box.replaceChildren();box.hidden=true;button.textContent='▶ Watch demo';button.setAttribute('aria-expanded','false');return;}
@@ -380,6 +384,40 @@ function toggleVideo(button){
  iframe.src='https://www.youtube-nocookie.com/embed/'+demo.id+'?rel=0&playsinline=1';
  iframe.title=demo.title;iframe.loading='lazy';iframe.allow='accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share';iframe.allowFullscreen=true;iframe.referrerPolicy='strict-origin-when-cross-origin';
  box.replaceChildren(iframe);box.hidden=false;button.textContent='Hide video';button.setAttribute('aria-expanded','true');
+}
+
+
+let activeNarration=null;
+function narrationAvailable(){return 'speechSynthesis' in window && 'SpeechSynthesisUtterance' in window}
+function stopNarration(){
+ const old=activeNarration;activeNarration=null;
+ if(narrationAvailable()&&old)window.speechSynthesis.cancel();
+ if(old){old.button.textContent='Listen to step-by-step';old.button.setAttribute('aria-pressed','false');old.status.textContent='';}
+}
+function narrationCard(id){
+ return '<div style="margin-top:12px"><button type="button" class="secondary" data-narrate="'+id+'" aria-pressed="false">Listen to step-by-step</button><p class="tip" data-narration-status aria-live="polite" style="margin:6px 0 0"></p></div>';
+}
+function startNarration(button){
+ if(activeNarration?.button===button){stopNarration();return}
+ stopNarration();
+ const card=button.closest('.exercise'),status=button.parentElement.querySelector('[data-narration-status]'),exercise=byId[button.dataset.narrate];
+ if(!exercise)return;
+ card.querySelector('details').open=true;
+ if(!narrationAvailable()){status.textContent='Audio is not supported in this browser. Follow the written steps above.';return;}
+ const [id,name,tags,dose,equipment,steps,tip,warning]=exercise;
+ const chunks=[...(warning?[{text:warning,label:'Safety note'}]:[]),...steps.map((text,i)=>({text:'Step '+(i+1)+'. '+text,label:'Step '+(i+1)+' of '+steps.length})),{text:'Form and pressure. '+tip,label:'Form and pressure'}];
+ const current={button,status};activeNarration=current;button.textContent='Stop instructions';button.setAttribute('aria-pressed','true');
+ function speak(i){
+  if(activeNarration!==current)return;
+  if(i>=chunks.length){stopNarration();status.textContent='Guide complete.';return;}
+  const chunk=chunks[i];status.textContent=chunk.label;
+  const voice=new SpeechSynthesisUtterance(chunk.text);voice.lang='en-US';voice.rate=0.88;
+  current.voice=voice;
+  voice.onend=()=>speak(i+1);
+  voice.onerror=()=>{if(activeNarration===current){stopNarration();status.textContent='Audio could not play. The written steps are open above.';}};
+  try{window.speechSynthesis.speak(voice)}catch{stopNarration();status.textContent='Audio could not play. The written steps are open above.';}
+ }
+ speak(0);
 }
 
 const byId=Object.fromEntries(exercises.map(e=>[e[0],e]));
@@ -395,19 +433,19 @@ let active=null, filter='All exercises', sets=read('creasefit-sets',2);
 let checks=read('creasefit-checks',{});
 function read(k,d){try{return JSON.parse(localStorage.getItem(k))??d}catch{return d}}
 function save(k,v){try{localStorage.setItem(k,JSON.stringify(v))}catch{}}
-function page(p){if(p!=='library')closeSelectionMenu();for(const id of ['home','library','session'])$('#'+id).hidden=id!==p;document.querySelectorAll('.nav').forEach(b=>b.classList.toggle('active',b.dataset.page===(p==='session'?'home':p)));window.scrollTo({top:0,behavior:'instant'})}
+function page(p){stopNarration();if(p!=='library')closeSelectionMenu();for(const id of ['home','library','session'])$('#'+id).hidden=id!==p;document.querySelectorAll('.nav').forEach(b=>b.classList.toggle('active',b.dataset.page===(p==='session'?'home':p)));window.scrollTo({top:0,behavior:'instant'})}
 function browse(g='All exercises'){filter=g;$('#filter').value=g;$('#search').value='';page('library');renderLibrary()}
-function card(e,session=false){const [id,name,tags,dose,equipment,steps,tip,warning]=e;const target=active?.startsWith('group:')?sets:active==='M'?1:sets;const key=active+'-'+id;const checkHtml=session?'<div class="set-list">'+Array.from({length:target},(_,i)=>'<label class="set-box"><input type="checkbox" data-check="'+id+'" data-set="'+i+'" '+(checks[key]?.[i]?'checked':'')+'> '+(active==='M'?'Done':'Set '+(i+1))+'</label>').join('')+'</div>':'';return '<article class="exercise"><h3>'+name+'</h3><div class="badges">'+tags.map(t=>'<span class="badge">'+t+'</span>').join('')+'</div><p class="dose">'+dose+' · '+equipment+'</p>'+(warning?'<p class="warning">'+warning+'</p>':'')+checkHtml+'<details '+(session?'open':'')+'><summary>How to do it</summary><ol>'+steps.map(s=>'<li>'+s+'</li>').join('')+'</ol><p class="tip"><strong>Form & pressure:</strong> '+tip+'</p></details>'+videoCard(id)+(session?'':'<label class="set-box" style="margin-top:12px"><input type="checkbox" data-select="'+id+'" '+(selected.has(id)?'checked':'')+'> Add to my session</label><button class="secondary single" data-single="'+id+'" style="margin-top:12px">Practice this exercise</button>')+'</article>'}
+function card(e,session=false){const [id,name,tags,dose,equipment,steps,tip,warning]=e;const target=active?.startsWith('group:')?sets:active==='M'?1:sets;const key=active+'-'+id;const checkHtml=session?'<div class="set-list">'+Array.from({length:target},(_,i)=>'<label class="set-box"><input type="checkbox" data-check="'+id+'" data-set="'+i+'" '+(checks[key]?.[i]?'checked':'')+'> '+(active==='M'?'Done':'Set '+(i+1))+'</label>').join('')+'</div>':'';return '<article class="exercise"><h3>'+name+'</h3><div class="badges">'+tags.map(t=>'<span class="badge">'+t+'</span>').join('')+'</div><p class="dose">'+dose+' · '+equipment+'</p>'+(warning?'<p class="warning">'+warning+'</p>':'')+checkHtml+'<details '+(session?'open':'')+'><summary>How to do it</summary><ol>'+steps.map(s=>'<li>'+s+'</li>').join('')+'</ol><p class="tip"><strong>Form & pressure:</strong> '+tip+'</p></details>'+narrationCard(id)+videoCard(id)+(session?'':'<label class="set-box" style="margin-top:12px"><input type="checkbox" data-select="'+id+'" '+(selected.has(id)?'checked':'')+'> Add to my session</label><button class="secondary single" data-single="'+id+'" style="margin-top:12px">Practice this exercise</button>')+'</article>'}
 function matching(){const q=$('#search').value.trim().toLowerCase();return exercises.filter(e=>(filter==='All exercises'||e[2].includes(filter))&&(!q||[e[1],...e[2],e[4]].join(' ').toLowerCase().includes(q)))}
-function renderLibrary(){let list=matching();$('#resultCount').textContent=list.length+' exercise'+(list.length===1?'':'s');$('#exerciseGrid').innerHTML=list.map(e=>card(e)).join('')||'<p>No matching exercises. Try a different search.</p>'}
+function renderLibrary(){stopNarration();let list=matching();$('#resultCount').textContent=list.length+' exercise'+(list.length===1?'':'s');$('#exerciseGrid').innerHTML=list.map(e=>card(e)).join('')||'<p>No matching exercises. Try a different search.</p>'}
 function sessionData(){if(active==='custom')return {title:'Custom session',description:'Practice your selected exercises at a comfortable level.',ids:[...selected]};if(routines[active])return routines[active];if(active?.startsWith('single:')){const id=active.split(':')[1];return {title:byId[id][1],description:'Practice at a comfortable level.',ids:[id]}}return null}
 function openSession(id){active=id;page('session');renderSession()}
-function renderSession(){const s=sessionData();if(!s)return;$('#sessionTitle').textContent=s.title;$('#sessionDescription').textContent=s.description;$('#sets').value=sets;$('#sets').disabled=active==='M';$('#setHint').textContent=active==='M'?'Move gently. Skip any exercise that causes pain.':'Choose a comfortable amount. Three sets are optional as your technique and recovery improve.';$('#sessionGrid').innerHTML=s.ids.map(id=>card(byId[id],true)).join('');progress()}
+function renderSession(){stopNarration();const s=sessionData();if(!s)return;$('#sessionTitle').textContent=s.title;$('#sessionDescription').textContent=s.description;$('#sets').value=sets;$('#sets').disabled=active==='M';$('#setHint').textContent=active==='M'?'Move gently. Skip any exercise that causes pain.':'Choose a comfortable amount. Three sets are optional as your technique and recovery improve.';$('#sessionGrid').innerHTML=s.ids.map(id=>card(byId[id],true)).join('');progress()}
 function progress(){let s=sessionData();if(!s)return;let n=0;for(let id of s.ids){if((checks[active+'-'+id]||[]).slice(0,active==='M'?1:sets).some(Boolean))n++}$('#sessionProgress').textContent=n===0?'Ready when you are':n+' exercise'+(n===1?'':'s')+' practiced'}
 $('#routineGrid').innerHTML=Object.entries(routines).map(([id,r])=>'<button class="routine" data-routine="'+id+'"><span class="tag">'+r.type+'</span><h3>'+r.title+'</h3><p>'+r.description+'</p><span class="start">Open workout</span></button>').join('');
 $('#homeGroups').innerHTML=groups.slice(1).map(g=>'<button class="group" data-group="'+g+'">'+g+'<span>'+exercises.filter(e=>e[2].includes(g)).length+' exercises</span></button>').join('');
 $('#filter').innerHTML=groups.map(g=>'<option>'+g+'</option>').join('');
-document.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;if(b.dataset.video){toggleVideo(b);return;}if(b.dataset.page==='home')page('home');if(b.dataset.page==='library')browse();if(b.dataset.group)browse(b.dataset.group);if(b.dataset.routine)openSession(b.dataset.routine);if(b.dataset.single)openSession('single:'+b.dataset.single)});
+document.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;if(b.dataset.narrate){startNarration(b);return;}if(b.dataset.video){toggleVideo(b);return;}if(b.dataset.page==='home')page('home');if(b.dataset.page==='library')browse();if(b.dataset.group)browse(b.dataset.group);if(b.dataset.routine)openSession(b.dataset.routine);if(b.dataset.single)openSession('single:'+b.dataset.single)});
 let selectionPinned=false;
 setupSelectionMenu();
 selectionStatus();
